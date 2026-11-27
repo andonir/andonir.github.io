@@ -13,7 +13,7 @@ export const content = {
       services: 'Servicios',
       projects: 'Ejemplos',
       about: 'Por qué conmigo',
-      contact: 'Hablamos',
+      contact: 'Hablemos',
     },
     hero: {
       eyebrow: 'Diseño y desarrollo web · Euskera y Castellano',
