@@ -188,7 +188,7 @@ export const content = {
       eyebrow: 'Web diseinua eta garapena · Euskara eta Gaztelania',
       title: 'Eraman zure denda edo marka lokala internetera, buruhausterik gabe.',
       subtitle:
-        'Arropa marka txikiekin, ile-apaindegiekin eta auzoko dendekin egiten dut lan: online saltzen edo hitzorduak jasotzen hasteko, nahiz eta oraindik argi ez izan nolako webgunea behar duzun.',
+        'Arropa marka txikiekin, ile-apaindegiekin eta auzoko dendekin egiten dut lan: online saltzen edo hitzorduak jasotzen hasteko, nahiz eta oraindik argi ez izan nolako webgunea behar duten.',
       primaryCta: 'WhatsApp bidez hitz egin',
       secondaryCta: 'Adibideak ikusi',
       selectorTitle: 'Ez duzu argi zer behar duzun?',
@@ -218,7 +218,7 @@ export const content = {
     services: {
       title: 'Zure egunerokorako pentsatutako webguneak',
       subtitle:
-        'Erabiliko ez dituzun funtziorik gabe eta agentzia handien aurrekonturik gabe. Benetan saltzen edo denbora aurrezten laguntzen dizuna eraikitzen dut.',
+        'Erabiliko ez duzun funtziorik gabe eta agentzia handien aurrekonturik gabe. Benetan saltzen edo denbora aurrezten laguntzen dizuna eraikitzen dut.',
       items: [
         {
           title: 'Online denda erraza',
@@ -258,7 +258,7 @@ export const content = {
           businessType: 'Ile-apaindegia eta estetika',
           title: 'Estudio Ibai',
           summary:
-            'Zerbitzuen eta prezioen zerrenda eguneratua, kokapen argia eta lana eten gabe hitzordua eskatzeko botoi zuzena.',
+            'Zerbitzu eta prezioen zerrenda eguneratua, kokapen argia eta lana ez eteteko pentsatua.',
           result:
             'Ordutegiak galdetzeko dei errepikakor gutxiago eta ordutegitik kanpo itxitako hitzordu gehiago.',
           imageUrl: '',
@@ -268,7 +268,7 @@ export const content = {
           businessType: 'Auzoko denda',
           title: 'Obrador & Despensa',
           summary:
-            'Sasoiko produktuen katalogo elebiduna (EU/ES) eta enkarguak egiteko eta dendan jasotzeko sistema erraza.',
+            'Garaiko produktuen katalogo elebiduna (EU/ES) eta enkarguak egiteko eta dendan jasotzeko sistema erraza.',
           result:
             'Auzokideak fidelizatzeko eta online salmentan lehen pausoa emateko modu erosoa, logistika konplikaturik gabe.',
           imageUrl: '',
@@ -276,12 +276,12 @@ export const content = {
       ],
     },
     trust: {
-      title: 'Tratu gertukoa, oinarri tekniko sendoarekin',
+      title: 'Gertuko tratua, oinarri tekniko sendoarekin',
       subtitle:
-        'Ez naiz bitartekariz betetako agentzia bat, baina ez dut lan inprobisaturik egiten. Prestakuntza teknikoa eta harreman zuzena uztartzen ditut.',
+        'Bitartekaririk gabe egiten dut lan. Prestakuntza teknikoa eta harreman zuzena konbinatzen ditut.',
       points: [
         {
-          title: 'Informatika Ingeniaritzako ikaslea',
+          title: 'Ingeniaritza Informatikoko ikaslea',
           description:
             'Gaur egungo errendimendu, segurtasun eta irisgarritasun estandarrekin egiten dut lan. Webgune azkarra eta ondo eraikia hasieratik.',
         },
@@ -293,7 +293,7 @@ export const content = {
         {
           title: 'Argitasuna euro bat gastatu aurretik',
           description:
-            'Zer behar duzun argi ez baduzu, lasai hitz egingo dugu. Zerbait txikiarekin hastea hobe bada, argi eta garbi esango dizut.',
+            'Zer behar duzun argi ez baduzu, lasai hitz egingo dugu.',
         },
         {
           title: 'Eskala txikia, arreta zuzena',
@@ -307,7 +307,7 @@ export const content = {
       items: [
         {
   q: 'Webgunea prest egon ondoren mantentze-zerbitzua eskaintzen duzu?',
-  a: 'Bai. Egiten ditudan webguneetarako mantentze-zerbitzua ere eskaintzen dut, eguneraketez, aldaketa puntuala batzuez edo denborarekin zure lokalak behar dituen doikuntzez ahaztu nahi baduzu.',
+  a: 'Bai. Egiten ditudan webguneetarako mantentze-zerbitzua ere eskaintzen dut, eguneraketez, aldaketa puntualez  edo denborarekin zure lokalak behar dituen hobekuntzez ahaztu nahi baduzu.',
 },
         {
           q: 'Prezioak, argazkiak edo produktuak nik neuk aldatu ahal izango ditut?',
